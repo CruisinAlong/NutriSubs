@@ -6,10 +6,12 @@
     <Grid Padding="24" RowSpacing="16">
         <Grid.RowDefinitions>
             <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
         </Grid.RowDefinitions>
 
         <ActivityIndicator
             x:Name="LoadingIndicator"
+            Grid.Row="0"
             IsVisible="False"
             VerticalOptions="Center"
             HorizontalOptions="Center"
@@ -17,6 +19,7 @@
 
         <VerticalStackLayout
             x:Name="EmptyStateLayout"
+            Grid.Row="0"
             IsVisible="False"
             Spacing="12"
             VerticalOptions="Center"
@@ -28,28 +31,9 @@
                 HorizontalOptions="Center"
                 HorizontalTextAlignment="Center"
                 TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
-
-            <!-- Just-in-case fallback: shown only when automatic recognition fails, so the
-                 user can manually retype/clarify the ingredient name and retry the lookup. -->
-            <VerticalStackLayout x:Name="ManualEntryLayout" IsVisible="False" Spacing="8">
-                <Label
-                    Text="Or type the ingredient name yourself:"
-                    FontSize="13"
-                    HorizontalOptions="Center"
-                    TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
-                <Entry
-                    x:Name="ManualIngredientEntry"
-                    Placeholder="e.g. calamansi"
-                    HorizontalOptions="Fill" />
-                <Button
-                    x:Name="ManualSearchButton"
-                    Text="Search"
-                    Clicked="OnManualSearchClicked"
-                    HorizontalOptions="Center" />
-            </VerticalStackLayout>
         </VerticalStackLayout>
 
-        <CollectionView x:Name="ResultsCollectionView" IsVisible="False" SelectionMode="None">
+        <CollectionView x:Name="ResultsCollectionView" Grid.Row="0" IsVisible="False" SelectionMode="None">
             <CollectionView.ItemTemplate>
                 <DataTemplate>
                     <Frame
@@ -60,16 +44,49 @@
                         BorderColor="{AppThemeBinding Light={StaticResource Gray200}, Dark={StaticResource Gray500}}">
                         <VerticalStackLayout Spacing="6">
                             <Label Text="{Binding ReplacementText}" FontAttributes="Bold" FontSize="16" />
+                            <Label
+                                Text="Inferred from the reverse of a verified substitution"
+                                FontSize="11"
+                                FontAttributes="Italic"
+                                IsVisible="{Binding IsInferredReverse}"
+                                TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
                             <Label Text="{Binding Instructions}" FontSize="13" />
                             <Label Text="{Binding FlavorImpact, StringFormat='Flavor: {0}'}" FontSize="12" TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
                             <Label Text="{Binding TextureImpact, StringFormat='Texture: {0}'}" FontSize="12" TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
                             <Label Text="{Binding Limitations, StringFormat='Note: {0}'}" FontSize="12" TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
                             <Label Text="{Binding SourceName, StringFormat='Source: {0}'}" FontSize="11" TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
+                            <Label Text="Note: price information is not available for this ingredient." FontSize="11" FontAttributes="Italic" IsVisible="{Binding ShowNoPriceNote}" TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
+                            <Button
+                                Text="Use this substitute"
+                                Clicked="OnApplySubstituteClicked"
+                                CommandParameter="{Binding .}"
+                                BackgroundColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}"
+                                TextColor="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource PrimaryDarkText}}"
+                                HorizontalOptions="Fill" />
                         </VerticalStackLayout>
                     </Frame>
                 </DataTemplate>
             </CollectionView.ItemTemplate>
         </CollectionView>
+
+        <!-- Always available, regardless of whether the ingredient was recognized or
+             results were found, so the user can add/search for any ingredient manually. -->
+        <VerticalStackLayout x:Name="ManualEntryLayout" Grid.Row="1" Spacing="8">
+            <Label
+                Text="Search or add an ingredient manually:"
+                FontSize="13"
+                HorizontalOptions="Center"
+                TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
+            <Entry
+                x:Name="ManualIngredientEntry"
+                Placeholder="e.g. calamansi"
+                HorizontalOptions="Fill" />
+            <Button
+                x:Name="ManualSearchButton"
+                Text="Search"
+                Clicked="OnManualSearchClicked"
+                HorizontalOptions="Center" />
+        </VerticalStackLayout>
     </Grid>
 
 </ContentPage>

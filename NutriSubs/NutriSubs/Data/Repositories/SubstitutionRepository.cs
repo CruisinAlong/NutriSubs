@@ -51,6 +51,52 @@ namespace NutriSubs.Data.Repositories
             return result;
         }
 
+        public async Task<List<SubstitutionWithDetails>> GetReverseForIngredientAsync(int substituteIngredientId)
+        {
+            // Find substitutions where this ingredient is the only component (a simple 1:1
+            // swap), i.e. SubstitutionId appears exactly once in SubstitutionComponents and
+            // that one row points at substituteIngredientId.
+            var candidateComponents = await _connection.QueryAsync<SubstitutionComponentEntity>(
+                @"SELECT * FROM SubstitutionComponents c
+                  WHERE c.SubstituteIngredientId = ?
+                  AND (SELECT COUNT(*) FROM SubstitutionComponents c2 WHERE c2.SubstitutionId = c.SubstitutionId) = 1",
+                substituteIngredientId);
+
+            var result = new List<SubstitutionWithDetails>(candidateComponents.Count);
+
+            foreach (var component in candidateComponents)
+            {
+                var substitution = await _connection.Table<SubstitutionEntity>()
+                    .Where(s => s.Id == component.SubstitutionId && s.IsActive)
+                    .FirstOrDefaultAsync();
+
+                if (substitution is null)
+                    continue;
+
+                var useCases = await _connection.Table<SubstitutionUseCaseEntity>()
+                    .Where(u => u.SubstitutionId == substitution.Id)
+                    .ToListAsync();
+
+                SourceEntity? source = null;
+                if (substitution.SourceId.HasValue)
+                {
+                    source = await _connection.Table<SourceEntity>()
+                        .Where(s => s.Id == substitution.SourceId.Value)
+                        .FirstOrDefaultAsync();
+                }
+
+                result.Add(new SubstitutionWithDetails
+                {
+                    Substitution = substitution,
+                    Components = new List<SubstitutionComponentEntity> { component },
+                    UseCases = useCases.Select(u => u.UseCase).ToList(),
+                    Source = source
+                });
+            }
+
+            return result;
+        }
+
         public async Task<int> UpsertSubstitutionAsync(SubstitutionEntity substitution)
         {
             SubstitutionEntity? existing = null;

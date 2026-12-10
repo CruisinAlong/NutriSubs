@@ -16,6 +16,13 @@ namespace NutriSubs.Services
         public required SubstitutionVerificationStatus VerificationStatus { get; init; }
         public string? SourceName { get; init; }
         public string? SourceUrl { get; init; }
+
+        // True when this option was auto-inferred by inverting a verified 1:1 substitution
+        // authored in the opposite direction (e.g. a verified "butter -> margarine" entry
+        // automatically also surfaces "margarine -> butter"), rather than being authored
+        // directly. Flagged so the UI can indicate the ratio/instructions were derived
+        // rather than independently verified in this direction.
+        public bool IsInferredReverse { get; init; }
     }
 
     public class SubstitutionComponentOption

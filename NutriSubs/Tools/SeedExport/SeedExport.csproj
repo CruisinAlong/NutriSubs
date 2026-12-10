@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\NutriSubs\Data\Seed\SeedData.cs" Link="SeedData.cs" />
+    <Compile Include="..\..\NutriSubs\Data\Seed\DatabaseSeederModels.cs" Link="DatabaseSeederModels.cs" />
+    <Compile Include="..\..\NutriSubs\Data\Entities\SubstitutionUseCase.cs" Link="SubstitutionUseCase.cs" />
+    <Compile Include="..\..\NutriSubs\Data\Entities\SubstitutionVerificationStatus.cs" Link="SubstitutionVerificationStatus.cs" />
+  </ItemGroup>
+
+</Project>

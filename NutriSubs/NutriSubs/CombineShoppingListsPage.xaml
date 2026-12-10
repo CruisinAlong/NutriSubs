@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NutriSubs.CombineShoppingListsPage"
+             Title="Combine Shopping Lists">
+
+    <VerticalStackLayout Padding="24" Spacing="16">
+
+        <Label
+            Text="Select the recipes to combine. Only recipes you've opened and adjusted this session are available."
+            FontSize="13"
+            TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
+
+        <CollectionView x:Name="RecipeNamesCollectionView" SelectionMode="Multiple">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Grid Padding="8" ColumnDefinitions="*,Auto">
+                        <Label Grid.Column="0" Text="{Binding .}" VerticalOptions="Center" FontSize="15" />
+                    </Grid>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Label
+            x:Name="EmptyStateLabel"
+            Text="No recipes with adjusted shopping lists yet. Open a recipe first, then come back here."
+            IsVisible="False"
+            FontSize="14"
+            TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
+
+        <Button
+            Text="Combine Selected"
+            Clicked="OnCombineClicked"
+            BackgroundColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}"
+            TextColor="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource PrimaryDarkText}}"
+            HorizontalOptions="Fill" />
+
+    </VerticalStackLayout>
+
+</ContentPage>

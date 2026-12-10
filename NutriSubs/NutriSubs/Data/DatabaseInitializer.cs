@@ -37,7 +37,11 @@ namespace NutriSubs.Data
             try
             {
                 await CreateSchemaAsync();
-                await MigrateAsync();
+                var needsSeedReset = await MigrateAsync();
+
+                if (needsSeedReset)
+                    await _seeder.ResetAsync();
+
                 await _seeder.SeedAsync();
             }
             catch (Exception ex)
@@ -61,9 +65,14 @@ namespace NutriSubs.Data
             await connection.CreateTableAsync<SubstitutionEntity>();
             await connection.CreateTableAsync<SubstitutionComponentEntity>();
             await connection.CreateTableAsync<SubstitutionUseCaseEntity>();
+            await connection.CreateTableAsync<SavedShoppingListEntity>();
         }
 
-        private async Task MigrateAsync()
+        // Returns true if the seed-managed tables (Ingredients, Substitutions, etc.) should
+        // be wiped before reseeding - used when the curated dataset itself was replaced
+        // (schema version 3: redone with verified university-extension substitutions),
+        // rather than just incrementally extended.
+        private async Task<bool> MigrateAsync()
         {
             var connection = _database.Connection;
 
@@ -73,20 +82,19 @@ namespace NutriSubs.Data
             {
                 // Fresh database: record the current version directly, no migration needed.
                 await connection.InsertAsync(new SchemaInfoEntity { Id = 1, Version = SchemaVersion.Current });
-                return;
+                return false;
             }
 
             if (info.Version == SchemaVersion.Current)
-                return;
+                return false;
 
-            // Migration steps would go here, e.g.:
-            // if (info.Version < 2) { await connection.ExecuteAsync("ALTER TABLE ..."); info.Version = 2; }
-            // Each step should be additive and run inside a transaction where it modifies data,
-            // preserving existing user data rather than dropping/recreating tables.
+            var needsSeedReset = info.Version < 3;
 
             info.Version = SchemaVersion.Current;
             info.UpdatedAt = DateTime.UtcNow;
             await connection.UpdateAsync(info);
+
+            return needsSeedReset;
         }
     }
 }

@@ -49,16 +49,39 @@ namespace NutriSubs.Data.Seed
     }
 
     // Idempotent seeder: running this multiple times (e.g. on every app start) upserts
-    // by stable Key/SeedKey instead of inserting duplicate rows.
+    // by stable Key/SeedKey instead of inserting duplicate rows. ResetAsync additionally
+    // wipes all seed-managed tables first, used when the curated dataset itself has been
+    // replaced (rather than incrementally extended) so stale rows never linger alongside
+    // the new verified dataset.
     public class DatabaseSeeder
     {
+        private readonly SubstitutionDatabase _database;
         private readonly IIngredientRepository _ingredientRepository;
         private readonly ISubstitutionRepository _substitutionRepository;
 
-        public DatabaseSeeder(IIngredientRepository ingredientRepository, ISubstitutionRepository substitutionRepository)
+        public DatabaseSeeder(
+            SubstitutionDatabase database,
+            IIngredientRepository ingredientRepository,
+            ISubstitutionRepository substitutionRepository)
         {
+            _database = database;
             _ingredientRepository = ingredientRepository;
             _substitutionRepository = substitutionRepository;
+        }
+
+        // Clears every seed-managed table so SeedAsync starts from a clean slate. Safe to
+        // call on every startup: it only removes rows that SeedAsync is about to
+        // recreate from SeedData, never user-generated data (e.g. SavedShoppingLists).
+        public async Task ResetAsync()
+        {
+            var connection = _database.Connection;
+
+            await connection.ExecuteAsync("DELETE FROM SubstitutionUseCases");
+            await connection.ExecuteAsync("DELETE FROM SubstitutionComponents");
+            await connection.ExecuteAsync("DELETE FROM Substitutions");
+            await connection.ExecuteAsync("DELETE FROM Sources");
+            await connection.ExecuteAsync("DELETE FROM IngredientAliases");
+            await connection.ExecuteAsync("DELETE FROM Ingredients");
         }
 
         public async Task SeedAsync()

@@ -1,7 +1,163 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\data\\seed\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\data\\seed\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\services\\substitutionlookupresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\services\\substitutionlookupresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\models\\ingredientrowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\models\\ingredientrowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\services\\substitutionlookupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\services\\substitutionlookupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\data\\seed\\databaseseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\data\\seed\\databaseseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\data\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\data\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\data\\schemaversion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\data\\schemaversion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\Tools\\SeedExport\\SeedExport.csproj||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Tools\\SeedExport\\SeedExport.csproj||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\nutrisubs.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\nutrisubs.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\data\\repositories\\substitutionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\data\\repositories\\substitutionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\data\\repositories\\ingredientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\data\\repositories\\ingredientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\data\\repositories\\iingredientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\data\\repositories\\iingredientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\data\\entities\\ingredientaliasentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\data\\entities\\ingredientaliasentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\recipepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\recipepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\recipepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\recipepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\substitutespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\substitutespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\substitutespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\substitutespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1076870958\\MainPage.xaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\services\\quantityscalingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\services\\quantityscalingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\models\\shoppinglist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\models\\shoppinglist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\services\\shoppinglistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\services\\shoppinglistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\shoppinglistpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\shoppinglistpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\shoppinglistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\shoppinglistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\services\\recipesessionstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\services\\recipesessionstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\combineshoppinglistspage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\combineshoppinglistspage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\combineshoppinglistspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\combineshoppinglistspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\data\\entities\\savedshoppinglistentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\data\\entities\\savedshoppinglistentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\data\\repositories\\isavedshoppinglistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\data\\repositories\\isavedshoppinglistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\data\\repositories\\savedshoppinglistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\data\\repositories\\savedshoppinglistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\savedshoppinglistspage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\savedshoppinglistspage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\savedshoppinglistspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\savedshoppinglistspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\resources\\styles\\colors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\resources\\styles\\colors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\platforms\\android\\resources\\values\\colors.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\platforms\\android\\resources\\values\\colors.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\browseingredientspage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\browseingredientspage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\browseingredientspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\browseingredientspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|c:\\users\\user\\dropbox\\pc\\documents\\github\\nutrisubs\\nutrisubs\\nutrisubs\\data\\repositories\\isubstitutionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BD7EA8B-0C19-46D5-AA27-4274A4E38D11}|NutriSubs\\NutriSubs.csproj|solutionrelative:nutrisubs\\data\\repositories\\isubstitutionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +165,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Bookmark",
@@ -34,6 +190,496 @@
             {
               "$type": "Bookmark",
               "Name": "ST:8:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SubstitutionLookupResult.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Services\\SubstitutionLookupResult.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\Services\\SubstitutionLookupResult.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Services\\SubstitutionLookupResult.cs",
+              "RelativeToolTip": "NutriSubs\\Services\\SubstitutionLookupResult.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T07:35:35.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ISubstitutionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\Repositories\\ISubstitutionRepository.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\Data\\Repositories\\ISubstitutionRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\Repositories\\ISubstitutionRepository.cs",
+              "RelativeToolTip": "NutriSubs\\Data\\Repositories\\ISubstitutionRepository.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAABQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T07:35:18.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "BrowseIngredientsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\BrowseIngredientsPage.xaml.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\BrowseIngredientsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\BrowseIngredientsPage.xaml.cs",
+              "RelativeToolTip": "NutriSubs\\BrowseIngredientsPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T07:24:41.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\Seed\\SeedData.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\Data\\Seed\\SeedData.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\Seed\\SeedData.cs",
+              "RelativeToolTip": "NutriSubs\\Data\\Seed\\SeedData.cs",
+              "ViewState": "AgIAAN8GAAAAAAAAAAASwGMGAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T05:31:45.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "BrowseIngredientsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\BrowseIngredientsPage.xaml",
+              "RelativeDocumentMoniker": "NutriSubs\\BrowseIngredientsPage.xaml",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\BrowseIngredientsPage.xaml",
+              "RelativeToolTip": "NutriSubs\\BrowseIngredientsPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-10T07:24:30.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SubstitutionLookupService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Services\\SubstitutionLookupService.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\Services\\SubstitutionLookupService.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Services\\SubstitutionLookupService.cs",
+              "RelativeToolTip": "NutriSubs\\Services\\SubstitutionLookupService.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAADwvwEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T06:58:50.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SchemaVersion.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\SchemaVersion.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\Data\\SchemaVersion.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\SchemaVersion.cs",
+              "RelativeToolTip": "NutriSubs\\Data\\SchemaVersion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T05:09:11.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IngredientRowViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Models\\IngredientRowViewModel.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\Models\\IngredientRowViewModel.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Models\\IngredientRowViewModel.cs",
+              "RelativeToolTip": "NutriSubs\\Models\\IngredientRowViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T00:12:30.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SeedExport.csproj",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\Tools\\SeedExport\\SeedExport.csproj",
+              "RelativeDocumentMoniker": "Tools\\SeedExport\\SeedExport.csproj",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\Tools\\SeedExport\\SeedExport.csproj",
+              "RelativeToolTip": "Tools\\SeedExport\\SeedExport.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-10T06:12:09.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DatabaseInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\DatabaseInitializer.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\Data\\DatabaseInitializer.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\DatabaseInitializer.cs",
+              "RelativeToolTip": "NutriSubs\\Data\\DatabaseInitializer.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAADgvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T05:09:11.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DatabaseSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\Seed\\DatabaseSeeder.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\Data\\Seed\\DatabaseSeeder.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\Seed\\DatabaseSeeder.cs",
+              "RelativeToolTip": "NutriSubs\\Data\\Seed\\DatabaseSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T08:33:23.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\MainPage.xaml",
+              "RelativeDocumentMoniker": "NutriSubs\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\MainPage.xaml",
+              "RelativeToolTip": "NutriSubs\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-05T00:11:29.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\MainPage.xaml.cs",
+              "RelativeToolTip": "NutriSubs\\MainPage.xaml.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAADgvx0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T00:09:44.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SubstitutionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\Repositories\\SubstitutionRepository.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\Data\\Repositories\\SubstitutionRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\Repositories\\SubstitutionRepository.cs",
+              "RelativeToolTip": "NutriSubs\\Data\\Repositories\\SubstitutionRepository.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAASwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T08:33:35.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NutriSubs.csproj",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\NutriSubs.csproj",
+              "RelativeDocumentMoniker": "NutriSubs\\NutriSubs.csproj",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\NutriSubs.csproj",
+              "RelativeToolTip": "NutriSubs\\NutriSubs.csproj",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwDIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-05T00:06:44.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IngredientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\Repositories\\IngredientRepository.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\Data\\Repositories\\IngredientRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\Repositories\\IngredientRepository.cs",
+              "RelativeToolTip": "NutriSubs\\Data\\Repositories\\IngredientRepository.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T08:33:31.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IIngredientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\Repositories\\IIngredientRepository.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\Data\\Repositories\\IIngredientRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\Repositories\\IIngredientRepository.cs",
+              "RelativeToolTip": "NutriSubs\\Data\\Repositories\\IIngredientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T08:33:28.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "colors.xml",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Platforms\\Android\\Resources\\values\\colors.xml",
+              "RelativeDocumentMoniker": "NutriSubs\\Platforms\\Android\\Resources\\values\\colors.xml",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Platforms\\Android\\Resources\\values\\colors.xml",
+              "RelativeToolTip": "NutriSubs\\Platforms\\Android\\Resources\\values\\colors.xml",
+              "ViewState": "AgIAAAQAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-12-08T07:24:12.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Colors.xaml",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Resources\\Styles\\Colors.xaml",
+              "RelativeDocumentMoniker": "NutriSubs\\Resources\\Styles\\Colors.xaml",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Resources\\Styles\\Colors.xaml",
+              "RelativeToolTip": "NutriSubs\\Resources\\Styles\\Colors.xaml",
+              "ViewState": "AgIAAAwAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T07:24:02.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ISavedShoppingListRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\Repositories\\ISavedShoppingListRepository.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\Data\\Repositories\\ISavedShoppingListRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\Repositories\\ISavedShoppingListRepository.cs",
+              "RelativeToolTip": "NutriSubs\\Data\\Repositories\\ISavedShoppingListRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T05:08:53.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IngredientAliasEntity.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\Entities\\IngredientAliasEntity.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\Data\\Entities\\IngredientAliasEntity.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\Entities\\IngredientAliasEntity.cs",
+              "RelativeToolTip": "NutriSubs\\Data\\Entities\\IngredientAliasEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T00:04:33.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SavedShoppingListsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\SavedShoppingListsPage.xaml.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\SavedShoppingListsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\SavedShoppingListsPage.xaml.cs",
+              "RelativeToolTip": "NutriSubs\\SavedShoppingListsPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T05:12:55.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "SavedShoppingListEntity.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\Entities\\SavedShoppingListEntity.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\Data\\Entities\\SavedShoppingListEntity.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\Entities\\SavedShoppingListEntity.cs",
+              "RelativeToolTip": "NutriSubs\\Data\\Entities\\SavedShoppingListEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T05:08:46.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "SavedShoppingListsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\SavedShoppingListsPage.xaml",
+              "RelativeDocumentMoniker": "NutriSubs\\SavedShoppingListsPage.xaml",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\SavedShoppingListsPage.xaml",
+              "RelativeToolTip": "NutriSubs\\SavedShoppingListsPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-05T05:12:41.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "SavedShoppingListRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\Repositories\\SavedShoppingListRepository.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\Data\\Repositories\\SavedShoppingListRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\Repositories\\SavedShoppingListRepository.cs",
+              "RelativeToolTip": "NutriSubs\\Data\\Repositories\\SavedShoppingListRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T05:09:03.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\USER\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1076870958\\MainPage.xaml",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1076870958\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\USER\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1076870958\\MainPage.xaml",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1076870958\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-05T03:32:23.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "QuantityScalingService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Services\\QuantityScalingService.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\Services\\QuantityScalingService.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Services\\QuantityScalingService.cs",
+              "RelativeToolTip": "NutriSubs\\Services\\QuantityScalingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T04:40:26.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ShoppingList.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Models\\ShoppingList.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\Models\\ShoppingList.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Models\\ShoppingList.cs",
+              "RelativeToolTip": "NutriSubs\\Models\\ShoppingList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T04:44:53.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CombineShoppingListsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\CombineShoppingListsPage.xaml.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\CombineShoppingListsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\CombineShoppingListsPage.xaml.cs",
+              "RelativeToolTip": "NutriSubs\\CombineShoppingListsPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T04:47:12.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CombineShoppingListsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\CombineShoppingListsPage.xaml",
+              "RelativeDocumentMoniker": "NutriSubs\\CombineShoppingListsPage.xaml",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\CombineShoppingListsPage.xaml",
+              "RelativeToolTip": "NutriSubs\\CombineShoppingListsPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-05T04:47:05.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RecipeSessionStore.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Services\\RecipeSessionStore.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\Services\\RecipeSessionStore.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Services\\RecipeSessionStore.cs",
+              "RelativeToolTip": "NutriSubs\\Services\\RecipeSessionStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T04:46:34.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ShoppingListPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\ShoppingListPage.xaml.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\ShoppingListPage.xaml.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\ShoppingListPage.xaml.cs",
+              "RelativeToolTip": "NutriSubs\\ShoppingListPage.xaml.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAABBwHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T04:45:39.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ShoppingListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\ShoppingListPage.xaml",
+              "RelativeDocumentMoniker": "NutriSubs\\ShoppingListPage.xaml",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\ShoppingListPage.xaml",
+              "RelativeToolTip": "NutriSubs\\ShoppingListPage.xaml",
+              "ViewState": "AgIAABYAAAAAAAAAAABBwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-05T04:45:27.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ShoppingListService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Services\\ShoppingListService.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\Services\\ShoppingListService.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Services\\ShoppingListService.cs",
+              "RelativeToolTip": "NutriSubs\\Services\\ShoppingListService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T04:45:15.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\MauiProgram.cs",
+              "RelativeToolTip": "NutriSubs\\MauiProgram.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T00:06:56.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SubstitutesPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\SubstitutesPage.xaml.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\SubstitutesPage.xaml.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\SubstitutesPage.xaml.cs",
+              "RelativeToolTip": "NutriSubs\\SubstitutesPage.xaml.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T00:14:31.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SubstitutesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\SubstitutesPage.xaml",
+              "RelativeDocumentMoniker": "NutriSubs\\SubstitutesPage.xaml",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\SubstitutesPage.xaml",
+              "RelativeToolTip": "NutriSubs\\SubstitutesPage.xaml",
+              "ViewState": "AgIAADMAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-05T00:14:07.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RecipePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\RecipePage.xaml.cs",
+              "RelativeDocumentMoniker": "NutriSubs\\RecipePage.xaml.cs",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\RecipePage.xaml.cs",
+              "RelativeToolTip": "NutriSubs\\RecipePage.xaml.cs",
+              "ViewState": "AgIAANwAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T00:13:50.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RecipePage.xaml",
+              "DocumentMoniker": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\RecipePage.xaml",
+              "RelativeDocumentMoniker": "NutriSubs\\RecipePage.xaml",
+              "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\RecipePage.xaml",
+              "RelativeToolTip": "NutriSubs\\RecipePage.xaml",
+              "ViewState": "AgIAAE8AAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-05T00:13:22.626Z"
             }
           ]
         },

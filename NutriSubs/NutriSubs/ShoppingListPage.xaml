@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NutriSubs.ShoppingListPage"
+             Title="Shopping List">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="16">
+
+            <Label
+                x:Name="SourceRecipesLabel"
+                FontSize="14"
+                FontAttributes="Italic"
+                TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
+
+            <Label Text="Ingredients to Buy" FontAttributes="Bold" FontSize="18" />
+
+            <Button
+                x:Name="SaveButton"
+                Text="Save Shopping List"
+                Clicked="OnSaveClicked"
+                BackgroundColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}"
+                TextColor="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource PrimaryDarkText}}"
+                HorizontalOptions="Fill" />
+
+            <CollectionView x:Name="EntriesCollectionView" SelectionMode="None">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Grid Padding="0,6" ColumnDefinitions="*,Auto" RowDefinitions="Auto,Auto">
+                            <Label
+                                Grid.Row="0"
+                                Grid.Column="0"
+                                Text="{Binding IngredientName}"
+                                FontSize="15" />
+                            <Label
+                                Grid.Row="0"
+                                Grid.Column="1"
+                                Text="{Binding QuantityDisplay}"
+                                FontSize="15"
+                                FontAttributes="Bold"
+                                HorizontalOptions="End" />
+                            <Label
+                                Grid.Row="1"
+                                Grid.ColumnSpan="2"
+                                Text="{Binding SourceDisplay}"
+                                FontSize="11"
+                                FontAttributes="Italic"
+                                TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
+                        </Grid>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+            <Label
+                x:Name="EmptyStateLabel"
+                Text="No ingredients found for this shopping list."
+                IsVisible="False"
+                FontSize="14"
+                TextColor="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

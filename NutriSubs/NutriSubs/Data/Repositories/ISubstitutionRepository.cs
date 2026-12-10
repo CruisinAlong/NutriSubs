@@ -21,6 +21,13 @@ namespace NutriSubs.Data.Repositories
         // their components, use cases, and source, suitable for ranking/display.
         Task<List<SubstitutionWithDetails>> GetForIngredientAsync(int ingredientId);
 
+        // Returns active substitutions where the given ingredient is used as the sole
+        // (single-component) substitute for some other original ingredient - i.e. a simple
+        // 1:1 swap. Used to auto-infer the reverse direction (B -> A) of a verified A -> B
+        // substitution without requiring a separately authored reverse entry. Compound
+        // (multi-component) substitutions are excluded since they don't invert cleanly.
+        Task<List<SubstitutionWithDetails>> GetReverseForIngredientAsync(int substituteIngredientId);
+
         Task<int> UpsertSubstitutionAsync(SubstitutionEntity substitution);
 
         Task ReplaceComponentsAsync(int substitutionId, IEnumerable<SubstitutionComponentEntity> components);

@@ -61,6 +61,21 @@ namespace NutriSubs.Services
 
             var ranked = await RankAsync(verified.ToList());
 
+            // Bi-directional lookup: also surface the reverse of any verified, simple 1:1
+            // substitution authored in the opposite direction (e.g. a verified
+            // "butter -> margarine" entry also makes "margarine -> butter" available),
+            // without needing a separately authored reverse entry. Only single-component
+            // substitutions are inverted since compound ones (e.g. milk -> vinegar + milk)
+            // don't invert into a single meaningful suggestion.
+            var reverseSubstitutions = await _substitutionRepository.GetReverseForIngredientAsync(ingredient.Id);
+            var verifiedReverse = reverseSubstitutions.Where(s => s.Substitution.VerificationStatus == SubstitutionVerificationStatus.Verified);
+
+            if (useCase is not null)
+                verifiedReverse = verifiedReverse.Where(s => s.UseCases.Contains(useCase.Value) || s.UseCases.Contains(SubstitutionUseCase.General));
+
+            var rankedReverse = await RankReverseAsync(verifiedReverse.ToList());
+            ranked.AddRange(rankedReverse);
+
             if (ranked.Count == 0)
             {
                 // Recognized ingredient, but no substitutes available for it (distinct from
@@ -89,6 +104,72 @@ namespace NutriSubs.Services
 
             Debug.WriteLine(
                 $"[NutriSubs] Ingredient lookup failed: original=\"{searchTerm}\" normalized=\"{parsed.IngredientName}\" reason={reason}.");
+        }
+
+        private async Task<List<SubstitutionOption>> RankReverseAsync(List<SubstitutionWithDetails> substitutions)
+        {
+            var options = new List<(SubstitutionOption Option, int Score)>();
+
+            foreach (var substitution in substitutions)
+            {
+                // Guaranteed exactly one component by GetReverseForIngredientAsync's query.
+                var component = substitution.Components.FirstOrDefault();
+                if (component is null || component.RatioNumerator == 0)
+                    continue;
+
+                var originalIngredient = await _ingredientRepository.GetByIdAsync(substitution.Substitution.OriginalIngredientId);
+                if (originalIngredient is null)
+                    continue;
+
+                // Invert the ratio: if "RatioNumerator/RatioDenominator substitute per 1 original"
+                // (e.g. 3/4 cup oil per 1 cup butter), the reverse is
+                // "RatioDenominator/RatioNumerator original per 1 substitute"
+                // (e.g. 4/3 cup butter per 1 cup oil).
+                var invertedComponent = new SubstitutionComponentOption
+                {
+                    IngredientName = originalIngredient.Name,
+                    RatioNumerator = component.RatioDenominator,
+                    RatioDenominator = component.RatioNumerator,
+                    OriginalUnit = component.SubstituteUnit,
+                    SubstituteUnit = component.OriginalUnit
+                };
+
+                var score = 100; // single-component, same tier as a direct 1:1 match
+                score += substitution.Source is not null ? 5 : 0;
+
+                options.Add((new SubstitutionOption
+                {
+                    Instructions = $"Use approximately {FormatRatio(invertedComponent.RatioNumerator, invertedComponent.RatioDenominator)} " +
+                        $"{invertedComponent.SubstituteUnit ?? "part(s)"} {originalIngredient.Name} for every " +
+                        $"{invertedComponent.OriginalUnit ?? "part"} of this ingredient called for. " +
+                        "(Inferred from the reverse of a verified substitution; adjust to taste.)",
+                    FlavorImpact = substitution.Substitution.FlavorImpact,
+                    TextureImpact = substitution.Substitution.TextureImpact,
+                    Limitations = substitution.Substitution.Limitations,
+                    Components = new List<SubstitutionComponentOption> { invertedComponent },
+                    UseCases = substitution.UseCases,
+                    VerificationStatus = substitution.Substitution.VerificationStatus,
+                    SourceName = substitution.Source?.SourceName,
+                    SourceUrl = substitution.Source?.SourceUrl,
+                    IsInferredReverse = true
+                }, score));
+            }
+
+            return options
+                .OrderByDescending(o => o.Score)
+                .Select(o => o.Option)
+                .ToList();
+        }
+
+        private static string FormatRatio(int numerator, int denominator)
+        {
+            if (denominator == 0 || numerator == denominator)
+                return "1";
+
+            if (numerator % denominator == 0)
+                return (numerator / denominator).ToString();
+
+            return $"{numerator}/{denominator}";
         }
 
         private async Task<List<SubstitutionOption>> RankAsync(List<SubstitutionWithDetails> substitutions)

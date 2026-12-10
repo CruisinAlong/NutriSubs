@@ -4,6 +4,6 @@ namespace NutriSubs.Data
     // Bump this and add a branch in DatabaseInitializer.MigrateAsync when the schema changes.
     public static class SchemaVersion
     {
-        public const int Current = 1;
+        public const int Current = 3;
     }
 }
