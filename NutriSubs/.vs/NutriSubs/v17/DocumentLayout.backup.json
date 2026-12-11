@@ -201,8 +201,7 @@
               "RelativeToolTip": "NutriSubs\\Services\\SubstitutionLookupResult.cs",
               "ViewState": "AgIAAAQAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T07:35:35.007Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T07:35:35.007Z"
             },
             {
               "$type": "Document",
@@ -214,8 +213,7 @@
               "RelativeToolTip": "NutriSubs\\Data\\Repositories\\ISubstitutionRepository.cs",
               "ViewState": "AgIAABsAAAAAAAAAAABQwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T07:35:18.589Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T07:35:18.589Z"
             },
             {
               "$type": "Document",
@@ -227,8 +225,7 @@
               "RelativeToolTip": "NutriSubs\\BrowseIngredientsPage.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAGMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T07:24:41.343Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T07:24:41.343Z"
             },
             {
               "$type": "Document",
@@ -238,7 +235,7 @@
               "RelativeDocumentMoniker": "NutriSubs\\Data\\Seed\\SeedData.cs",
               "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\Data\\Seed\\SeedData.cs",
               "RelativeToolTip": "NutriSubs\\Data\\Seed\\SeedData.cs",
-              "ViewState": "AgIAAKMGAAAAAAAAAAASwGMGAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAAN8GAAAAAAAAAAASwGMGAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T05:31:45.696Z",
               "EditorCaption": ""
@@ -253,8 +250,7 @@
               "RelativeToolTip": "NutriSubs\\BrowseIngredientsPage.xaml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-10T07:24:30.326Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T07:24:30.326Z"
             },
             {
               "$type": "Document",
@@ -266,8 +262,7 @@
               "RelativeToolTip": "NutriSubs\\Services\\SubstitutionLookupService.cs",
               "ViewState": "AgIAAH4AAAAAAAAAAADwvwEAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T06:58:50.728Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T06:58:50.728Z"
             },
             {
               "$type": "Document",
@@ -279,8 +274,7 @@
               "RelativeToolTip": "NutriSubs\\Data\\SchemaVersion.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T05:09:11.392Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-05T05:09:11.392Z"
             },
             {
               "$type": "Document",
@@ -292,8 +286,7 @@
               "RelativeToolTip": "NutriSubs\\Models\\IngredientRowViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T00:12:30.161Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-05T00:12:30.161Z"
             },
             {
               "$type": "Document",
@@ -305,8 +298,7 @@
               "RelativeToolTip": "Tools\\SeedExport\\SeedExport.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-10T06:12:09.092Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T06:12:09.092Z"
             },
             {
               "$type": "Document",
@@ -318,8 +310,7 @@
               "RelativeToolTip": "NutriSubs\\Data\\DatabaseInitializer.cs",
               "ViewState": "AgIAADAAAAAAAAAAAADgvwAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T05:09:11.275Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-05T05:09:11.275Z"
             },
             {
               "$type": "Document",
@@ -331,8 +322,7 @@
               "RelativeToolTip": "NutriSubs\\Data\\Seed\\DatabaseSeeder.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T08:33:23.15Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T08:33:23.15Z"
             },
             {
               "$type": "Document",
@@ -344,8 +334,7 @@
               "RelativeToolTip": "NutriSubs\\MainPage.xaml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-05T00:11:29.594Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-05T00:11:29.594Z"
             },
             {
               "$type": "Document",
@@ -357,8 +346,7 @@
               "RelativeToolTip": "NutriSubs\\MainPage.xaml.cs",
               "ViewState": "AgIAAC4AAAAAAAAAAADgvx0AAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T00:09:44.152Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-05T00:09:44.152Z"
             },
             {
               "$type": "Document",
@@ -370,8 +358,7 @@
               "RelativeToolTip": "NutriSubs\\Data\\Repositories\\SubstitutionRepository.cs",
               "ViewState": "AgIAADMAAAAAAAAAAAASwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T08:33:35.589Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T08:33:35.589Z"
             },
             {
               "$type": "Document",
@@ -381,7 +368,7 @@
               "RelativeDocumentMoniker": "NutriSubs\\NutriSubs.csproj",
               "ToolTip": "C:\\Users\\USER\\Dropbox\\PC\\Documents\\GitHub\\NutriSubs\\NutriSubs\\NutriSubs\\NutriSubs.csproj",
               "RelativeToolTip": "NutriSubs\\NutriSubs.csproj",
-              "ViewState": "AgIAABMAAAAAAAAAAAAQwDIAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAACwAAAAAAAAAAABBwDIAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-05T00:06:44.277Z",
               "EditorCaption": ""
@@ -396,8 +383,7 @@
               "RelativeToolTip": "NutriSubs\\Data\\Repositories\\IngredientRepository.cs",
               "ViewState": "AgIAAJIAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T08:33:31.233Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T08:33:31.233Z"
             },
             {
               "$type": "Document",
@@ -409,8 +395,7 @@
               "RelativeToolTip": "NutriSubs\\Data\\Repositories\\IIngredientRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T08:33:28.042Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T08:33:28.042Z"
             },
             {
               "$type": "Document",
@@ -422,8 +407,7 @@
               "RelativeToolTip": "NutriSubs\\Platforms\\Android\\Resources\\values\\colors.xml",
               "ViewState": "AgIAAAQAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
-              "WhenOpened": "2026-12-08T07:24:12.841Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T07:24:12.841Z"
             },
             {
               "$type": "Document",
@@ -435,8 +419,7 @@
               "RelativeToolTip": "NutriSubs\\Resources\\Styles\\Colors.xaml",
               "ViewState": "AgIAAAwAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-08T07:24:02.59Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T07:24:02.59Z"
             },
             {
               "$type": "Document",
@@ -460,8 +443,7 @@
               "RelativeToolTip": "NutriSubs\\Data\\Entities\\IngredientAliasEntity.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T00:04:33.548Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-05T00:04:33.548Z"
             },
             {
               "$type": "Document",
@@ -641,8 +623,7 @@
               "RelativeToolTip": "NutriSubs\\SubstitutesPage.xaml.cs",
               "ViewState": "AgIAAGsAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T00:14:31.408Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-05T00:14:31.408Z"
             },
             {
               "$type": "Document",
@@ -654,8 +635,7 @@
               "RelativeToolTip": "NutriSubs\\SubstitutesPage.xaml",
               "ViewState": "AgIAADMAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-05T00:14:07.118Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-05T00:14:07.118Z"
             },
             {
               "$type": "Document",

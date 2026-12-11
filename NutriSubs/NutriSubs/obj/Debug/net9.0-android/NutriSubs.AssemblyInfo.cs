@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NutriSubs")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+9677e73b19ffcc0e80c6922f586093aec12352ba")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+60c6f362c04047a9d6515b3e2e2bb9a742cc890c")]
 [assembly: System.Reflection.AssemblyProductAttribute("NutriSubs")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NutriSubs")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
