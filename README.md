@@ -21,31 +21,6 @@ Pre-built Android APKs are published under the **[Releases](../../releases)** pa
 - **Manual fallback search** — If an ingredient isn't automatically recognized, you can manually type the ingredient name to search again, so you're never stuck.
 - **Distinguishes "not recognized" vs. "no substitutes available"** — The app clearly tells you whether an ingredient simply isn't in the database yet, or if it's recognized but doesn't have a verified substitute.
 
-## Substitutable ingredients
-
-The app ships with a curated seed dataset of **~35 ingredients** across common categories, each with one or more verified substitution options. Supported ingredients (and their common aliases) include:
-
-### Dairy
-Milk · Buttermilk · Butter · Margarine · Heavy Cream (*heavy whipping cream*) · Plain Yogurt · Sour Cream · Evaporated Milk · Condensed Milk
-
-### Baking
-Egg (*itlog*) · All-Purpose Flour (*harina*) · Baking Powder · Baking Soda · Cornstarch · Vanilla Extract
-
-### Sweeteners
-White Sugar (*asukal*) · Brown Sugar · Honey · Muscovado Sugar
-
-### Cooking Essentials & Seasoning
-Vegetable Oil · Olive Oil · Vinegar (*suka*) · Lemon Juice · Calamansi (*calamondin*, *kalamansi*)
-
-### Protein
-Chicken Breast (*manok*) · Ground Pork (*giniling na baboy*) · Ground Beef · Tofu (*tokwa*)
-
-### Filipino Staples
-Coconut Milk (*gata*) · Fish Sauce (*patis*) · Soy Sauce (*toyo*) · Tamarind (*sampalok*) · Shrimp Paste (*bagoong*)
-
-### Vegetables
-Cabbage (*repolyo*) · Carrot (*karot*) · Eggplant (*talong*) · Bok Choy (*pechay*)
-
 Each ingredient may have multiple substitution recipes depending on use case (Baking, Frying, Sauces, Soups, Drinks, or General), along with notes on flavor/texture impact and limitations. The ingredient and substitution list is actively maintained and expected to grow over time — if your ingredient isn't recognized yet, try the in-app manual search, as more entries may already cover it under a different name or spelling.
 
 ## Tech stack
